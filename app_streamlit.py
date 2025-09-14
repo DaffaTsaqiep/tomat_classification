@@ -29,5 +29,6 @@ if st.button("Prediksi", type="primary"):
 	st.balloons()
 
 st.divider()
-st.caption("Dibuat dengan 🍅 oleh **Faraj Putra Wardoyo**")
+st.caption("Dibuat dengan 🍅 oleh **Daffa Tsaqiif P**")
+
 
